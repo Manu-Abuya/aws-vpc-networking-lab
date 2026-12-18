@@ -6,7 +6,7 @@ Hands-on AWS networking projects, extended with architecture design and document
 _To be written in Stage 2._
 
 ## Architecture
-_Diagram and design coming._
+![Project 1 architecture](docs/diagrams/project-01-vpc-foundation.drawio.png)
 
 ## Projects
 | # | Project | Status |
